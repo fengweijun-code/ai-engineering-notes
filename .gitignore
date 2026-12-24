@@ -1,0 +1,18 @@
+﻿# 敏感密钥（绝对不能上传！）
+.env
+.env.*
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 前端依赖
+node_modules/
+dist/
+
+# 系统杂项
+.DS_Store
+Thumbs.db
