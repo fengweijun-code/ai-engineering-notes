@@ -2,7 +2,7 @@
 
 ## 目录
 
-- [CS50P-Python-Programming](./CS50P-Python-Programming/) — Harvard CS50P（Week 0 – Week 9
+- [CS50P-Python-Programming](./CS50P-Python-Programming/) — Harvard CS50P（Week 0 – Week 9）
   - [week0_functions_variables.ipynb](./CS50P-Python-Programming/week0_functions_variables.ipynb) — Functions, Variables
   - [week1_conditionals.ipynb](./CS50P-Python-Programming/week1_conditionals.ipynb) — Conditionals
   - [week2_loops.ipynb](./CS50P-Python-Programming/week2_loops.ipynb) — Loops
