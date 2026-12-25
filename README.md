@@ -14,3 +14,7 @@
   - [week8_oop.ipynb](./CS50P-Python-Programming/week8_oop.ipynb) — Object-Oriented Programming
   - [week9_et_cetera.ipynb](./CS50P-Python-Programming/week9_et_cetera.ipynb) — Et Cetera
   - [keypoints.md](./CS50P-Python-Programming/keypoints.md) — Week 0–9 Keypoints Quick Checking
+
+---
+
+> **Workflow**: Daily commits and `.ipynb` notebook diff reviews in this repository are managed with [git-sync-push-lite](https://github.com/fengweijun-code/git-sync-push-lite).
