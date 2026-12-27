@@ -14,6 +14,15 @@
   - [week8_oop.ipynb](./CS50P-Python-Programming/week8_oop.ipynb) — Object-Oriented Programming
   - [week9_et_cetera.ipynb](./CS50P-Python-Programming/week9_et_cetera.ipynb) — Et Cetera
   - [keypoints.md](./CS50P-Python-Programming/keypoints.md) — Week 0–9 Keypoints Quick Checking
+- [CS50SQL-Databases](./CS50SQL-Databases/) — Harvard CS50SQL（Week 0 – Week 6）
+  - [week0_querying.ipynb](./CS50SQL-Databases/week0_querying.ipynb) — Querying
+  - [week1_relating.ipynb](./CS50SQL-Databases/week1_relating.ipynb) — Relating
+  - [week2_designing.ipynb](./CS50SQL-Databases/week2_designing.ipynb) — Designing
+  - [week3_writing.ipynb](./CS50SQL-Databases/week3_writing.ipynb) — Writing
+  - [week4_viewing.ipynb](./CS50SQL-Databases/week4_viewing.ipynb) — Viewing
+  - [week5_optimizing.ipynb](./CS50SQL-Databases/week5_optimizing.ipynb) — Optimizing
+  - [week6_scaling.ipynb](./CS50SQL-Databases/week6_scaling.ipynb) — Scaling
+  - [keypoints.md](./CS50SQL-Databases/keypoints.md) — Week 0–6 Keypoints Quick Checking
 
 ---
 
