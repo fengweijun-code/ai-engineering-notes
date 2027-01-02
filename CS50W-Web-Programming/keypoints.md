@@ -100,3 +100,22 @@
    - 客户端靠 `Cache-Control` 与 `ETag`（`304 Not Modified`）省带宽；服务端靠页面/片段/数据缓存（Django Cache / Redis）拦截重复昂贵的数据库查询。
 3. **Web 安全底线（HTTPS + 慢哈希 + 防 XSS + 防 CSRF）**
    - 密钥走环境变量禁入 Git，传输走 **HTTPS/TLS**，密码存 **PBKDF2/Argon2 加盐哈希**；**防 XSS** 靠输出自动 HTML 转义（慎用 `|safe` 与 `innerHTML`）；**防 CSRF** 靠“状态修改绝不用 `GET` + 所有 `POST` 强制校验 `{% csrf_token %}`”。
+
+---
+
+## 面试高频概念定性速查（“XX 是什么？”）
+
+| 概念 | 准确身份 | 一句话核心作用 |
+| :--- | :--- | :--- |
+| **DOM** | 浏览器内存对象树模型 | 浏览器把静态 HTML 解析成的活对象树，供 JS 动态查询与修改页面 |
+| **Git / PR（Pull Request）** | 分布式版本控制工具 / 代码协作评审流程 | 分支隔离与历史回滚；PR 通过 Diff 审查 + CI 门禁安全合入主分支 |
+| **Decorator（`@decorator`）** | Python 高阶函数语法机制 | 无侵入式给函数外挂鉴权、路由、缓存、重试等通用横切逻辑 |
+| **HTTP（`GET`/`POST`/状态码）** | 客户端-服务端通信协议 | 无状态请求/响应规范：`GET` 只读查询，`POST` 改状态或传敏感数据 |
+| **Django vs FastAPI** | Python Web 后端框架 | Django 大而全自带后台与 ORM；FastAPI 轻量异步 + Pydantic，是 AI/API 工程首选 |
+| **ORM & Migration** | 对象关系映射层 & 表结构版本控制机制 | 用类操作 SQL 表；Migration 像 Git 一样可回溯地演进线上数据库结构 |
+| **Cookie & Session** | 浏览器键值存储 & 服务端会话状态机制 | 弥补 HTTP 无状态，为每位访客隔离独立的登录态与用户数据 |
+| **TypeScript vs JavaScript** | 带编译期静态类型的 JS 超集 / 浏览器运行语言 | TS 在编码与构建期查错，运行时擦除类型为纯 JS 执行 |
+| **API & `fetch()`（`async/await`）** | 前后端通信接口 & 浏览器异步请求机制 | 不阻塞界面、不刷新整页拉取后端 JSON 数据并局部更新 DOM |
+| **SPA & React** | 前端单页架构 & Meta 开源的 UI 库（Library） | 组件化 + 声明式 `UI = f(State)`；完整项目常配 **Next.js** 框架与 **Tailwind CSS** |
+| **CI/CD（GitHub Actions）& Docker** | 自动化流水线服务 & 容器化打包工具 | Push/PR 自动跑测试部署；Docker 打包一致运行环境消灭“在我电脑能跑” |
+| **Load Balancer / Cache / HTTPS / XSS & CSRF** | 高可用扩展与 Web 安全核心机制 | 水平扩展分发与共享 Session、多级缓存减负、TLS 加密、转义防脚本注入、Token 防跨站伪造 |
