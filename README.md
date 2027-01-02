@@ -34,6 +34,10 @@
   - [week7_testing_ci_cd.ipynb](./CS50W-Web-Programming/week7_testing_ci_cd.ipynb) — Testing, CI/CD
   - [week8_scalability_security.ipynb](./CS50W-Web-Programming/week8_scalability_security.ipynb) — Scalability and Security
   - [keypoints.md](./CS50W-Web-Programming/keypoints.md) — Week 0–8 Keypoints Quick Checking
+- [Algorithms-LeetCode](./Algorithms-LeetCode/) — LeetCode Hot 100 精简 48 题（Python3 · 按 8 大专题按需沉淀）
+  - [01_hash_array_interval.ipynb](./Algorithms-LeetCode/01_hash_array_interval.ipynb) — Hash, Array, Prefix Sum & Intervals（`#1`）
+  - [04_linked_list_lru.ipynb](./Algorithms-LeetCode/04_linked_list_lru.ipynb) — Linked List, Fast & Slow Pointers & LRU（`#141`）
+  - [keypoints.md](./Algorithms-LeetCode/keypoints.md) — Python3 刷题避坑速查 & 8 大专题模板总表
 
 ---
 
