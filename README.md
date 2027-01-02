@@ -23,6 +23,17 @@
   - [week5_optimizing.ipynb](./CS50SQL-Databases/week5_optimizing.ipynb) — Optimizing
   - [week6_scaling.ipynb](./CS50SQL-Databases/week6_scaling.ipynb) — Scaling
   - [keypoints.md](./CS50SQL-Databases/keypoints.md) — Week 0–6 Keypoints Quick Checking
+- [CS50W-Web-Programming](./CS50W-Web-Programming/) — Harvard CS50W（Week 0 – Week 8）
+  - [week0_html_css.ipynb](./CS50W-Web-Programming/week0_html_css.ipynb) — HTML and CSS
+  - [week1_git.ipynb](./CS50W-Web-Programming/week1_git.ipynb) — Git
+  - [week2_python.ipynb](./CS50W-Web-Programming/week2_python.ipynb) — Python
+  - [week3_django.ipynb](./CS50W-Web-Programming/week3_django.ipynb) — Django
+  - [week4_sql_models_migrations.ipynb](./CS50W-Web-Programming/week4_sql_models_migrations.ipynb) — SQL, Models, and Migrations
+  - [week5_javascript.ipynb](./CS50W-Web-Programming/week5_javascript.ipynb) — JavaScript
+  - [week6_user_interfaces.ipynb](./CS50W-Web-Programming/week6_user_interfaces.ipynb) — User Interfaces
+  - [week7_testing_ci_cd.ipynb](./CS50W-Web-Programming/week7_testing_ci_cd.ipynb) — Testing, CI/CD
+  - [week8_scalability_security.ipynb](./CS50W-Web-Programming/week8_scalability_security.ipynb) — Scalability and Security
+  - [keypoints.md](./CS50W-Web-Programming/keypoints.md) — Week 0–8 Keypoints Quick Checking
 
 ---
 
